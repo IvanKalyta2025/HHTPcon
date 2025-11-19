@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HHTPcon")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+61bb0ade43aa063c2ab8d94a5698c51fafd50d17")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6548cff0949e7092c0240f8f776ca2a89b644c2a")]
 [assembly: System.Reflection.AssemblyProductAttribute("HHTPcon")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HHTPcon")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

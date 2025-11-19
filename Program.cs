@@ -13,11 +13,13 @@ public class Program
         var client = listener.AcceptTcpClient(); //AcceptTcpClient ожидает входящее подключение и возвращает объект TcpClient, представляющий это подключение.
         using var stream = client.GetStream(); //GetStream возвращает сетевой поток для чтения и записи данных.
         using var reader = new StreamReader(stream); //streamreader читает поток байтов и преобразует их в символы.
+        using var writer = new StreamWriter(stream); //streamwriter записывает символы в поток байтов
         {
             for (string line = null; line != string.Empty; line = reader.ReadLine())
             {
                 Console.WriteLine(line);
             }
+            writer.WriteLine("Hello from server");
         }
 
     }
