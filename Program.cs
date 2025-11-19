@@ -14,7 +14,7 @@ public class Program
         using var stream = client.GetStream(); //GetStream возвращает сетевой поток для чтения и записи данных.
         using var reader = new StreamReader(stream); //streamreader читает поток байтов и преобразует их в символы.
         {
-            for (string line = null; line != null; line = reader.ReadLine())
+            for (string line = null; line != string.Empty; line = reader.ReadLine())
             {
                 Console.WriteLine(line);
             }
