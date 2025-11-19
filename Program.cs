@@ -4,7 +4,7 @@ using System.Net.Sockets;
 
 public class Program
 {
-    public void Main(string[] args)
+    static void Main(string[] args)
     {
         //TcpListener это методо который используется для прослушивания входящих сетевых подключений по протоколу TCP.
         TcpListener listener = new TcpListener(IPAddress.Any, 80); //IPAddress.Any позволяет принимать подключения на всех сетевых интерфейсах машины, а 80 это стандартный порт для HTTP.
@@ -14,7 +14,7 @@ public class Program
         using var stream = client.GetStream(); //GetStream возвращает сетевой поток для чтения и записи данных.
         using var reader = new StreamReader(stream); //streamreader читает поток байтов и преобразует их в символы.
         {
-            for (var line = ""; line != null; line = reader.ReadLine())
+            for (string line = null; line != null; line = reader.ReadLine())
             {
                 Console.WriteLine(line);
             }
@@ -22,3 +22,4 @@ public class Program
 
     }
 }
+
